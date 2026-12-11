@@ -28,12 +28,10 @@ Hoje atuo na **BCR.CX**, onde sou responsável pelo front-end de diversos produt
 
 | Projeto | Descrição | Stack |
 | --- | --- | --- |
+| **Kliq Manager** | PWA de gestão para pequenos e médios negócios: agendamentos online, catálogo de produtos, relatórios de vendas e pagamentos via Pix e cartão | React · TypeScript · PWA · Stripe |
 | [**Conciex Messaging**](https://conciex.com/produtos/conciex-messaging) | Plataforma SaaS de envio em massa, automações e mensagens via WhatsApp, SMS e e-mail | React · TypeScript · Zendesk |
 | [**Conciex Kanban**](https://conciex.com/produtos/conciex-kanban) | Gestão de tarefas integrada à Zendesk para supervisores de times de suporte | React · TypeScript · Tailwind · Zendesk |
 | [**Lumio UI**](https://lumio-ui-website.vercel.app/) | Design system criado do zero, com tokens, componentes e documentação | React · TypeScript · CSS · Storybook |
-| [**Central de ajuda Havaianas**](https://alpargatasdtcbrasil.zendesk.com/hc/pt-br) | Help Center focado em autoatendimento e abertura de chamados | HTML · CSS · JavaScript · Zendesk Guide |
-| [**Buki**](https://github.com/caamag/Buki) | E-commerce com catálogo, carrinho e fluxo de compra | React · TypeScript · NestJS · PostgreSQL |
-| [**Portal do consumidor Philco**](https://atendimento-philco.zendesk.com/hc/pt-br) | Portal para tirar dúvidas, consultar pedidos e localizar assistência técnica | HTML · CSS · JavaScript · Zendesk |
 
 ---
 
